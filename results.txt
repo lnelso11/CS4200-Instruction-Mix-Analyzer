@@ -1,0 +1,8 @@
+Instruction Mix Analysis
+------------------------
+Total Instructions: 20
+
+ALU Instructions: 9 (45.00%)
+Memory Instructions: 6 (30.00%)
+Branch Instructions: 4 (20.00%)
+Other Instructions: 1 (5.00%)
